@@ -159,10 +159,4 @@ Push the folder to a Git repository, choose **New > Blueprint** in Render, pick 
 
 Set `TEST_DATABASE_URL` to run the first two against a real Postgres server.
 
-## Limits of this version
 
-- Triplicate does not send email. The owner shares the link, and signatures show up in the app.
-- Signing records a typed name, consent, time, IP address and document fingerprint. It is not a certificate-based signature such as Aadhaar eSign.
-- There is no password reset, team accounts or billing yet.
-
-More: [business plan](docs/BUSINESS.md)
