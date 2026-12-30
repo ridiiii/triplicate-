@@ -1,0 +1,14 @@
+# Alternative to Vercel: one Node web service on Render's free plan.
+services:
+  - type: web
+    name: triplicate
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: DATABASE_URL
+        sync: false
